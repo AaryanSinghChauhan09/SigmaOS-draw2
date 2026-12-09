@@ -4,8 +4,6 @@
 //! bounding-box computation, and SVG serialization.
 //! Inspired by librsvg/Inkscape path conventions.
 
-use std::collections::BTreeMap;
-
 /// Configuration for SigmaOS-draw2
 #[derive(Debug, Clone, PartialEq)]
 pub struct Config {
@@ -132,31 +130,31 @@ pub fn parse_path(d: &str) -> Result<Path, String> {
     let toks = tokenize(d)?;
     let mut cmds = Vec::new();
     let mut i = 0;
-    let mut cur = 'M';
     // implicit lineto after moveto
     let mut implicit_l: Option<char> = None;
     while i < toks.len() {
-        if toks[i]
+        let cur = if toks[i]
             .chars()
             .next()
             .is_some_and(|c| c.is_ascii_alphabetic())
         {
-            cur = toks[i].chars().next().unwrap();
+            let ch = toks[i].chars().next().unwrap();
             i += 1;
-            implicit_l = match cur {
+            implicit_l = match ch {
                 'M' => Some('L'),
                 'm' => Some('l'),
                 _ => None,
             };
-            if cur == 'Z' || cur == 'z' {
+            if ch == 'Z' || ch == 'z' {
                 cmds.push(PathCmd::Close);
                 continue;
             }
+            ch
         } else if let Some(l) = implicit_l {
-            cur = l;
+            l
         } else {
             return Err("path data must start with command".into());
-        }
+        };
         let rel = cur.is_ascii_lowercase();
         let c = cur.to_ascii_uppercase();
         let num = |i: &mut usize| -> Result<f64, String> {
