@@ -23,6 +23,12 @@ impl State {
         Ok(())
     }
 }
+impl Default for State {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 fn main() -> ExitCode {
     println!("SigmaOS v0.1.0");
     ExitCode::SUCCESS
