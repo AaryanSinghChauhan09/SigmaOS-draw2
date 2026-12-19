@@ -1,6 +1,6 @@
 ---
 name: sigmaos-draw2-maintenance
-description: Maintain SigmaOS-draw2 (system): Vector drawing app alternate component
+description: "Maintain SigmaOS-draw2 (system): Vector drawing app alternate component"
 ---
 
 # SigmaOS-draw2 Maintenance & Parity Skill
