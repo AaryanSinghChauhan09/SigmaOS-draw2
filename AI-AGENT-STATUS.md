@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-draw2
-- **Description:** Vector drawing app alternate component
+- **Description:** vector drawing document model
 - **Implementation:** Rust — 2 source file(s), ~741 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs(skill): sync skills/ mirror with filled .agents status (2026-12-21)
+- **Working tree:** 2 uncommitted change(s)
 
 ## Connection status
 

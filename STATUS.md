@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Vector drawing app alternate component
+- **Description:** vector drawing document model
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-draw2` · Version `0.1.0` · Kind `-draw2` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
