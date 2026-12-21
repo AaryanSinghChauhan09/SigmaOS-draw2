@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~741 non-empty LOC
 - **Tests:** `tests/` present
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-craft-core`
+
+Thin scaffold/placeholder consolidated into SigmaOS-craft-core (working implementation); repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
