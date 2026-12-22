@@ -1,6 +1,6 @@
 # SigmaOS-draw2
 
-- **Description:** Vector drawing app alternate component
+- **Description:** vector drawing document model
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~741 non-empty LOC
 - **Tests:** `tests/` present
