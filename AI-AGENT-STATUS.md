@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 2 source file(s), ~741 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(skill): sync skills/ mirror with filled .agents status (2026-12-21)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
+- **Working tree:** clean
 
 ## Connection status
 
